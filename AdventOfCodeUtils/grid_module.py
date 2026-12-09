@@ -41,4 +41,4 @@ def get_locations(grid, val):
     return locs
 
 def get_size(grid):
-    return len(grid[0]),len(grid)
+    return len(grid[0])-1,len(grid)-1
