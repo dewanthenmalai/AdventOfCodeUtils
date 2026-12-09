@@ -39,3 +39,6 @@ def get_locations(grid, val):
         cols = [j for j,x in enumerate(grid[i]) if x == val]
         locs.extend([(j,i) for j in cols])
     return locs
+
+def get_size(grid):
+    return len(grid[0]),len(grid)
