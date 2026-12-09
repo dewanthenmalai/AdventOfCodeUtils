@@ -27,6 +27,9 @@ def valid_coord(grid, coord):
 def pos_move(coord, dir):
     return tuple_add(coord, DIRECTIONS[dir])
 
+def get_orthogonal_adjacent(grid, coord):
+    return [tuple_add(coord, dir) for dir in ["N","E","S","W"] if valid_coord(grid, tuple_add(coord, dir))]
+
 def get_adjacent(grid, coord):
     return [tuple_add(coord, dir) for dir in DIRECTIONS.values() if valid_coord(grid, tuple_add(coord, dir))]
 
