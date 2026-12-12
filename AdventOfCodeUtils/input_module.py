@@ -21,9 +21,10 @@ def parse_input(puzzle1_handler, puzzle2_handler, puzzle=1, test=False, style="l
     
     match puzzle:
         case 1:
-            puzzle1_handler(input)
+            value = puzzle1_handler(input)
         case 2:
-            puzzle2_handler(input)
+            value = puzzle2_handler(input)
         case _:
-            print(f"Invalid puzzle {args.puzzle}")
+            print(f"Invalid puzzle {puzzle}")
             return
+    print(value)
